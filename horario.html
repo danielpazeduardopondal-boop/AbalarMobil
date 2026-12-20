@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Horario</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-horario">
+            <header class="cabecera-horario">
+                <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="titulo-horario">
+                    <h1>Horario</h1>
+                    <p>Daniel</p>
+                </div>
+            </header>
+
+            <nav class="dias-horario" aria-label="Días da semana">
+                <button type="button" class="dia-horario" data-dia="luns" aria-controls="horario-luns">L</button>
+                <button type="button" class="dia-horario" data-dia="martes" aria-controls="horario-martes">M</button>
+                <button type="button" class="dia-horario activo" data-dia="mercores" aria-controls="horario-mercores" aria-current="page">Me</button>
+                <button type="button" class="dia-horario" data-dia="xoves" aria-controls="horario-xoves">X</button>
+                <button type="button" class="dia-horario" data-dia="venres" aria-controls="horario-venres">V</button>
+            </nav>
+
+            <main class="lista-horario" aria-label="Horario de clase">
+                <section class="horario-dia" id="horario-luns" aria-label="Horario do lunes" hidden>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>16:00</time><time>17:10</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>17:10</time><time>18:00</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:00</time><time>18:50</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:50</time><time>19:40</time></div>
+                        <div class="detalle-clase"><h2>Itinerario persoal para a empregabilidade I</h2><p>Laura Torres Lozano</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:00</time><time>20:50</time></div>
+                        <div class="detalle-clase"><h2>Itinerario persoal para a empregabilidade I</h2><p>Laura Torres Lozano</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:50</time><time>21:40</time></div>
+                        <div class="detalle-clase"><h2>Contornos de desenvolvemento</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>21:40</time><time>22:30</time></div>
+                        <div class="detalle-clase"><h2>Contornos de desenvolvemento</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                </section>
+
+                <section class="horario-dia" id="horario-martes" aria-label="Horario do martes" hidden>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>16:00</time><time>17:10</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>17:10</time><time>18:00</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:00</time><time>18:50</time></div>
+                        <div class="detalle-clase"><h2>Inglés profesional (GS)</h2><p>María Isabel Cedeira Rivas</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:50</time><time>19:40</time></div>
+                        <div class="detalle-clase"><h2>Sostibilidade aplicada ao sistema produtivo</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:00</time><time>20:50</time></div>
+                        <div class="detalle-clase"><h2>Linguaxes de marcas e sistemas de xestión de información</h2><p>José Manuel Pazos Casteloso</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:50</time><time>21:40</time></div>
+                        <div class="detalle-clase"><h2>Linguaxes de marcas e sistemas de xestión de información</h2><p>José Manuel Pazos Casteloso</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>21:40</time><time>22:30</time></div>
+                        <div class="detalle-clase"><h2>Itinerario persoal para a empregabilidade I</h2><p>Laura Torres Lozano</p></div>
+                    </article>
+                </section>
+
+                <section class="horario-dia" id="horario-mercores" aria-label="Horario do miércoles">
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>17:10</time><time>18:00</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:00</time><time>18:50</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:50</time><time>19:40</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:00</time><time>20:50</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:50</time><time>21:40</time></div>
+                        <div class="detalle-clase"><h2>Itinerario persoal para a empregabilidade I</h2><p>Laura Torres Lozano</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>21:40</time><time>22:30</time></div>
+                        <div class="detalle-clase"><h2>Contornos de desenvolvemento</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                </section>
+
+                <section class="horario-dia" id="horario-xoves" aria-label="Horario do jueves" hidden>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>16:00</time><time>17:10</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>17:10</time><time>18:00</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:00</time><time>18:50</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:50</time><time>19:40</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:00</time><time>20:50</time></div>
+                        <div class="detalle-clase"><h2>Linguaxes de marcas e sistemas de xestión de información</h2><p>José Manuel Pazos Casteloso</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:50</time><time>21:40</time></div>
+                        <div class="detalle-clase"><h2>Linguaxes de marcas e sistemas de xestión de información</h2><p>José Manuel Pazos Casteloso</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>21:40</time><time>22:30</time></div>
+                        <div class="detalle-clase"><h2>Inglés profesional (GS)</h2><p>María Isabel Cedeira Rivas</p></div>
+                    </article>
+                </section>
+
+                <section class="horario-dia" id="horario-venres" aria-label="Horario do viernes" hidden>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>16:00</time><time>17:10</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>17:10</time><time>18:00</time></div>
+                        <div class="detalle-clase"><h2>Bases de datos</h2><p>Rubén Leis Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:00</time><time>18:50</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>18:50</time><time>19:40</time></div>
+                        <div class="detalle-clase"><h2>Programación</h2><p>Natalia María Rodríguez Rodríguez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:00</time><time>20:50</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                    <article class="clase-horario">
+                        <div class="hora-clase"><time>20:50</time><time>21:40</time></div>
+                        <div class="detalle-clase"><h2>Sistemas informáticos</h2><p>María Sanniguel Suárez</p></div>
+                    </article>
+                </section>
+            </main>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html" aria-current="page">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a href="index.html">Titorias</a>
+                        <a href="index.html">Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+
+        <script>
+            document.querySelectorAll(".dia-horario").forEach(function (boton) {
+                boton.addEventListener("click", function () {
+                    document.querySelectorAll(".dia-horario").forEach(function (dia) {
+                        dia.classList.remove("activo");
+                        dia.removeAttribute("aria-current");
+                    });
+                    document.querySelectorAll(".horario-dia").forEach(function (horario) {
+                        horario.hidden = true;
+                    });
+                    boton.classList.add("activo");
+                    boton.setAttribute("aria-current", "page");
+                    document.getElementById("horario-" + boton.dataset.dia).hidden = false;
+                });
+            });
+        </script>
+    </body>
+</html>

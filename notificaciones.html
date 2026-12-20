@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Avisos e comunicacións individuais</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-avisos">
+            <header class="cabecera-avisos">
+                <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="titulo-avisos">
+                    <h1>Avisos e comunicacións<br>individuais</h1>
+                    <p>Daniel</p>
+                </div>
+
+                <button type="button" class="boton-filtro-avisos" aria-label="Filtrar avisos" aria-controls="filtro-avisos" onclick="document.getElementById('filtro-avisos').classList.toggle('aberto')">
+                    <svg viewBox="0 0 44 44" aria-hidden="true">
+                        <path d="M6 12h32M6 22h32M6 32h32"></path>
+                        <circle cx="29" cy="12" r="4"></circle>
+                        <circle cx="17" cy="22" r="4"></circle>
+                        <circle cx="25" cy="32" r="4"></circle>
+                    </svg>
+                </button>
+            </header>
+
+            <main class="lista-avisos" aria-label="Avisos e comunicacións individuais">
+                <a class="aviso-publicacion" href="notificaciones.html" aria-label="Abrir aviso Normas exames">
+                    <svg class="icono-campana" viewBox="0 0 84 84" aria-hidden="true">
+                        <circle cx="42" cy="42" r="40"></circle>
+                        <path d="M27 49h30l-5-7V31c0-7-4-12-10-12s-10 5-10 12v11z"></path>
+                        <path d="M37 55c1 4 3 6 5 6s4-2 5-6M24 52h36M42 15v5"></path>
+                    </svg>
+
+                    <div class="conteudo-aviso">
+                        <h2>NORMAS EXAMES</h2>
+                        <p class="data-aviso">09 dec. 26 - 30 dec. 26</p>
+                        <p class="texto-aviso">Na realización dos exames non está permitido o uso de teléfonos móbiles, reloxos de calquera...</p>
+                    </div>
+                </a>
+            </main>
+
+            <div class="filtro-avisos" id="filtro-avisos" aria-label="Filtros de avisos">
+                <button type="button" onclick="document.getElementById('filtro-avisos').classList.remove('aberto')">Pechar</button>
+            </div>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html" aria-current="page">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a href="index.html">Titorias</a>
+                        <a href="index.html">Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>

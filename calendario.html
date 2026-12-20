@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Calendario</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-calendario">
+            <header class="cabecera-calendario">
+                <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="titulo-calendario">
+                    <h1>Calendario</h1>
+                    <p>Daniel</p>
+                </div>
+            </header>
+
+            <main class="corpo-calendario" aria-label="Calendario escolar">
+                <div class="mes-calendario" id="mes-calendario" aria-live="polite">
+                    <section class="titulo-mes">
+                        <p id="ano-calendario">2026</p>
+                        <h2 id="nome-mes-calendario">Decembro</h2>
+                    </section>
+                    <div class="dias-semana" aria-hidden="true">
+                        <span>L</span>
+                        <span>M</span>
+                        <span>X</span>
+                        <span>J</span>
+                        <span>V</span>
+                        <span>S</span>
+                        <span>D</span>
+                    </div>
+                    <div class="grella-calendario" id="grella-calendario"></div>
+                </div>
+
+                <div class="lexenda-calendario" aria-label="Lexenda do calendario">
+                    <span><i class="punto-nonlectivo"></i>Día non lectivo</span>
+                    <span><i class="punto-centro"></i>Día propio do centro</span>
+                </div>
+            </main>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html" aria-current="page">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a href="index.html">Titorias</a>
+                        <a href="index.html">Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+
+        <script>
+            var meses = [
+                { ano: 2026, nome: "Decembro", mes: 11, nonLectivos: [[22,31]] },
+                { ano: 2027, nome: "Xaneiro", mes: 0, nonLectivos: [[1,7],[23,31]] },
+                { ano: 2027, nome: "Febreiro", mes: 1, nonLectivos: [[6,10],[13,14],[20,21],[27,28]] },
+                { ano: 2027, nome: "Marzo", mes: 2, nonLectivos: [[6,7],[13,14],[19,28]] },
+                { ano: 2027, nome: "Abril", mes: 3, nonLectivos: [[3,4],[10,11],[17,18],[24,25]] },
+                { ano: 2027, nome: "Maio", mes: 4, nonLectivos: [[1,2],[8,9],[15,16],[22,23],[29,30]] },
+                { ano: 2027, nome: "Xuño", mes: 5, nonLectivos: [[5,6],[12,13],[19,20],[26,27]] }
+            ];
+            var indiceMes = 0;
+            var inicioX = null;
+            var mesCalendario = document.getElementById("mes-calendario");
+
+            function dentroRango(dia, rangos) {
+                return rangos.some(function (rango) {
+                    return dia >= rango[0] && dia <= rango[1];
+                });
+            }
+
+            function finDeSemana(dia, ano, mes) {
+                var diaSemana = new Date(ano, mes, dia).getDay();
+                return diaSemana === 0 || diaSemana === 6;
+            }
+
+            function representarMes() {
+                var datos = meses[indiceMes];
+                document.getElementById("ano-calendario").textContent = datos.ano;
+                document.getElementById("nome-mes-calendario").textContent = datos.nome;
+
+                var grella = document.getElementById("grella-calendario");
+                grella.textContent = "";
+
+                var primeiro = new Date(datos.ano, datos.mes, 1).getDay();
+                var offset = (primeiro + 6) % 7;
+                var dias = new Date(datos.ano, datos.mes + 1, 0).getDate();
+
+                for (var celda = 0; celda < offset; celda++) {
+                    grella.appendChild(document.createElement("span"));
+                }
+
+                for (var dia = 1; dia <= dias; dia++) {
+                    var boton = document.createElement("button");
+                    boton.type = "button";
+                    boton.textContent = dia;
+                    boton.className = "dia-calendario";
+                    if (dentroRango(dia, datos.nonLectivos) || finDeSemana(dia, datos.ano, datos.mes)) {
+                        boton.classList.add("nonlectivo");
+                    }
+                    grella.appendChild(boton);
+                }
+            }
+
+            function cambiarMes(direccion) {
+                indiceMes += direccion;
+                if (indiceMes < 0) indiceMes = 0;
+                if (indiceMes >= meses.length) indiceMes = meses.length - 1;
+                representarMes();
+            }
+
+            mesCalendario.addEventListener("touchstart", function (evento) {
+                inicioX = evento.changedTouches[0].clientX;
+            }, { passive: true });
+
+            mesCalendario.addEventListener("touchend", function (evento) {
+                if (inicioX === null) return;
+                var diferencia = evento.changedTouches[0].clientX - inicioX;
+                if (Math.abs(diferencia) > 45) cambiarMes(diferencia < 0 ? 1 : -1);
+                inicioX = null;
+            }, { passive: true });
+
+            var ratoInicio = null;
+            mesCalendario.addEventListener("mousedown", function (evento) {
+                ratoInicio = evento.clientX;
+            });
+            mesCalendario.addEventListener("mouseup", function (evento) {
+                if (ratoInicio === null) return;
+                var diferencia = evento.clientX - ratoInicio;
+                if (Math.abs(diferencia) > 45) cambiarMes(diferencia < 0 ? 1 : -1);
+                ratoInicio = null;
+            });
+
+            representarMes();
+        </script>
+    </body>
+</html>

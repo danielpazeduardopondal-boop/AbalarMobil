@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Cualificacións</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil">
+            <header class="cabecera cabecera-cualificacions">
+                <div class="barra-arriba">
+                    <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">☰</button>
+                    <span class="titulo-pagina">Cualificacións</span>
+                </div>
+                <span class="subtitulo-cualificacions">1º Desenvolvemento de aplicacións multipl...</span>
+                <nav class="navegacion-aba" aria-label="Avaliacións">
+                    <span class="aba-avaliacion activa" aria-current="page">1ª Ava.</span>
+                    <span class="aba-avaliacion">2ª Ava.</span>
+                    <span class="aba-avaliacion">3ª Ava.</span>
+                    <span class="aba-avaliacion">Final</span>
+                </nav>
+            </header>
+
+            <main class="lista-cualificacions" aria-label="Notas da primeira avaliación">
+                <section class="nota-calificacion">
+                    <h2>Bases de datos</h2>
+                    <p class="nota-resultado nota-bien">Bien - <strong>6</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: bien, 6 de 10">
+                        <span class="progreso-nota nota-bien" style="width: 60%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Contornos de desenvolvemento</h2>
+                    <p class="nota-resultado nota-notable">Notable - <strong>7</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: notable, 7 de 10">
+                        <span class="progreso-nota nota-notable" style="width: 70%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Inglés profesional (GS)</h2>
+                    <p class="nota-resultado nota-bien">Bien - <strong>6</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: bien, 6 de 10">
+                        <span class="progreso-nota nota-bien" style="width: 60%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Itinerario personal para a empregabilidade I</h2>
+                    <p class="nota-resultado nota-notable">Notable - <strong>7</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: notable, 7 de 10">
+                        <span class="progreso-nota nota-notable" style="width: 70%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Linguaxes de marcas e sistemas de xestión de información</h2>
+                    <p class="nota-resultado nota-suficiente">Suficiente - <strong>5</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: suficiente, 5 de 10">
+                        <span class="progreso-nota nota-suficiente" style="width: 50%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Programación</h2>
+                    <p class="nota-resultado nota-insuficiente">Insuficiente - <strong>4</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: insuficiente, 4 de 10">
+                        <span class="progreso-nota nota-insuficiente" style="width: 40%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Sistemas informáticos</h2>
+                    <p class="nota-resultado nota-notable">Notable - <strong>7</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: notable, 7 de 10">
+                        <span class="progreso-nota nota-notable" style="width: 70%;"></span>
+                    </div>
+                </section>
+
+                <section class="nota-calificacion">
+                    <h2>Sostibilidade aplicada ao sistema productivo</h2>
+                    <p class="nota-resultado nota-sobresaliente">Sobresaliente - <strong>10</strong></p>
+                    <div class="barra-nota" role="img" aria-label="Nota: sobresaliente, 10 de 10">
+                        <span class="progreso-nota nota-sobresaliente" style="width: 100%;"></span>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="pie-informe">
+                <button type="button" class="boton-informe">Solicitar informe de avaliación</button>
+            </footer>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a>Titorias</a>
+                        <a>Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Descargar documentos</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-documentos">
+            <header class="cabecera-documentos">
+                <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="titulo-documentos">
+                    <h1>Descargar documentos</h1>
+                    <p>Daniel</p>
+                </div>
+            </header>
+
+            <main class="lista-documentos" aria-label="Documentos descargables">
+                <a href="#" class="documento-descarga">
+                    <span>Certificado competencia dixital<br>nivel iniciación</span>
+                    <svg viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="m10 6 12 10-12 10"></path>
+                    </svg>
+                </a>
+                <a href="#" class="documento-descarga">
+                    <span>Certificado competencia dixital<br>nivel intermedio</span>
+                    <svg viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="m10 6 12 10-12 10"></path>
+                    </svg>
+                </a>
+                <a href="#" class="documento-descarga documento-matricula">
+                    <span>Certificado de matrícula - 1º<br>
+                        Desenvolvemento de aplicacións<br>
+                        multiplataforma (ciclo formativo de grao<br>
+                        superior)
+                    </span>
+                    <svg viewBox="0 0 32 32" aria-hidden="true">
+                        <path d="m10 6 12 10-12 10"></path>
+                    </svg>
+                </a>
+            </main>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a href="index.html">Titorias</a>
+                        <a href="index.html">Transporte</a>
+                        <a href="documentos.html" aria-current="page">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>

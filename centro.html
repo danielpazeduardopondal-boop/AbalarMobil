@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - O centro</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-centro">
+            <header class="cabecera-centro">
+                <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="titulo-centro">
+                    <h1>O centro</h1>
+                    <p>Daniel</p>
+                </div>
+            </header>
+
+            <main class="corpo-centro">
+                <section class="datos-centro" aria-label="Datos do centro">
+                    <div class="selo-centro" aria-hidden="true">
+                        <svg viewBox="0 0 84 84">
+                            <circle cx="42" cy="42" r="38"></circle>
+                            <circle cx="42" cy="42" r="12"></circle>
+                            <circle cx="42" cy="42" r="3"></circle>
+                            <path d="M42 54v13M34 67h16M58 30c2 8-2 15-8 18"></path>
+                        </svg>
+                    </div>
+                    <h2>IES Fernando Wirtz Suárez</h2>
+                    <p>Instituto de Educación Secundaria</p>
+                    <p>Rúa Cabaleiros 1</p>
+                </section>
+
+                <nav class="contactos-centro" aria-label="Contactos do centro">
+                    <a href="tel:+34986200100" class="contacto-centro">
+                        <svg viewBox="0 0 32 32" aria-hidden="true">
+                            <path d="M8 4l5 1 2 6-3 3c2 4 4 6 8 8l3-3 6 2v5c0 2-1 3-3 3C15 28 4 17 3 6c0-2 1-3 3-3z"></path>
+                        </svg>
+                        <span>Teléfono</span>
+                    </a>
+                    <a href="mailto:ies.fernando.wirtz@edu.xunta.gal" class="contacto-centro">
+                        <svg viewBox="0 0 32 32" aria-hidden="true">
+                            <rect x="3" y="7" width="26" height="18"></rect>
+                            <path d="M4 8l12 10L28 8M4 24l9-10m15 10l-9-10"></path>
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.edu.xunta.gal/fp/centro/iesfernandowirtz" class="contacto-centro">
+                        <svg viewBox="0 0 32 32" aria-hidden="true">
+                            <circle cx="16" cy="16" r="12"></circle>
+                            <path d="M4 16h24M16 4c4 4 6 8 6 12s-2 8-6 12c-4-4-6-8-6-12s2-8 6-12z"></path>
+                        </svg>
+                        <span>Web</span>
+                    </a>
+                </nav>
+            </main>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html" aria-current="page">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a href="index.html">Titorias</a>
+                        <a href="index.html">Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>

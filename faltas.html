@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="gl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>abalarMobil - Faltas</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+
+    <body>
+        <div class="pantalla-movil pagina-faltas">
+            <header class="cabecera-faltas">
+                <div class="barra-faltas">
+                    <button type="button" class="boton-menu" aria-label="Abrir menú" aria-controls="menu-lateral" onclick="document.getElementById('menu-lateral').classList.toggle('aberto')">☰</button>
+                    <div class="titulo-faltas">
+                        <span class="nome-paxina-faltas">Faltas asisten...</span>
+                        <span class="nome-alumno-faltas">Daniel</span>
+                    </div>
+                    <div class="acciones-faltas">
+                        <button type="button" class="boton-accion-faltas" aria-label="Editar faltas">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M5 10h14M5 15h12M5 20h8M4 6h20v18H4z"></path>
+                                <path d="m18 21 8-8 3 3-8 8-4 1z"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="boton-accion-faltas" aria-label="Ordenar faltas">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M5 7h15M5 13h11M5 19h8M22 6v19m-5-5 5 5 5-5"></path>
+                            </svg>
+                        </button>
+                        <button type="button" class="boton-accion-faltas" aria-label="Filtrar faltas">
+                            <svg viewBox="0 0 32 32" aria-hidden="true">
+                                <path d="M5 8h22M5 16h22M5 24h22"></path>
+                                <circle cx="12" cy="8" r="3"></circle>
+                                <circle cx="21" cy="16" r="3"></circle>
+                                <circle cx="10" cy="24" r="3"></circle>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <main class="lista-faltas" aria-label="Rexistro de faltas de asistencia">
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>14</span><span class="mes-grupo">decembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Programación</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>18:00 - 18:50</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 14/12/2026</p>
+                    </article>
+                </section>
+
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>09</span><span class="mes-grupo">decembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Contornos de desenvolvemento</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>21:40 - 22:30</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 09/12/2026</p>
+                    </article>
+                </section>
+
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>04</span><span class="mes-grupo">decembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Bases de datos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>16:00 - 17:10</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 04/12/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Bases de datos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>17:10 - 18:00</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 04/12/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Programación</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>18:00 - 18:50</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 04/12/2026</p>
+                    </article>
+                </section>
+
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>01</span><span class="mes-grupo">decembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta non-xustificada"></span>
+                            <h3>Programación</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Non xustificada</p>
+                                <p>16:00 - 17:10</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 01/12/2026</p>
+                    </article>
+                </section>
+
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>20</span><span class="mes-grupo">novembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Bases de datos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>16:00 - 17:10</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 20/11/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Bases de datos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>17:10 - 18:00</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 20/11/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Programación</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>18:00 - 18:50</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 23/11/2026</p>
+                    </article>
+                </section>
+
+                <section class="grupo-faltas">
+                    <h2 class="data-grupo"><span>11</span><span class="mes-grupo">novembro</span></h2>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Sistemas informáticos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>17:10 - 18:00</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 11/11/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Sistemas informáticos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>18:00 - 18:50</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 11/11/2026</p>
+                    </article>
+                    <article class="rexistro-falta">
+                        <div class="cabeceira-rexistro">
+                            <span class="punto-falta xustificada"></span>
+                            <h3>Bases de datos</h3>
+                        </div>
+                        <div class="detalle-rexistro">
+                            <svg class="icono-asistencia" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="5" r="2"></circle>
+                                <path d="M7 21l2-7-3 2-2-3m13 8-2-7 3 2 2-3M4 10l4 2m12-2-4 2M3 3l18 18"></path>
+                            </svg>
+                            <div>
+                                <strong>ASISTENCIA</strong>
+                                <p>Xustificada polo centro</p>
+                                <p>18:50 - 19:40</p>
+                            </div>
+                        </div>
+                        <p class="data-rexistro">Data de rexistro: 13/11/2026</p>
+                    </article>
+                </section>
+            </main>
+
+            <nav class="navegacion-faltas" aria-label="Seccións de faltas">
+                <a class="seccion-falta activa" href="faltas.html" aria-current="page">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                        <path d="M7 3v4m10-4v4M3 10h18"></path>
+                    </svg>
+                    <span>ASISTENCIA</span>
+                </a>
+                <span class="seccion-falta">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 3h11l4 4v14H5zM16 3v5h4M8 11h8M8 14h6"></path>
+                        <circle cx="19" cy="6" r="4"></circle>
+                        <path d="m18 5 2 2m0-2-2 2"></path>
+                    </svg>
+                    <span>CONDUCTA</span>
+                </span>
+            </nav>
+
+            <aside class="menu-lateral" id="menu-lateral" aria-label="Menú principal">
+                <a href="index.html" class="cabecera-menu" aria-label="Volver ao perfil principal">
+                    <img src="perfil.jpg" alt="foto de perfil" class="menu-foto">
+                    <div class="datos-cabecera">
+                        <p class="cabecera-nombre">Daniel Paz Paz</p>
+                        <p class="cabecera-curso">1º Desenvolvemento de aplicacións multiplataforma</p>
+                    </div>
+                </a>
+                <div class="menu-corpo">
+                    <nav>
+                        <a href="cualificacions.html">Cualificacións</a>
+                        <a href="faltas.html" aria-current="page">Faltas</a>
+                        <a href="notificaciones.html">Avisos e comunicacións individuais</a>
+                        <a href="horario.html">Horario</a>
+                        <a href="centro.html">O centro</a>
+                        <a href="calendario.html">Calendario</a>
+                        <a href="mensaxeria.html">Mensaxeria</a>
+                        <a>Titorias</a>
+                        <a>Transporte</a>
+                        <a href="documentos.html">Descargar documentos</a>
+                        <a href="escolarizacion.html">Escolarización</a>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </body>
+</html>
